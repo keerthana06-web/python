@@ -1,0 +1,6 @@
+name=input("Enter the name: ")
+age=int(input("Enter the age: "))
+Salary=float(input("Enter Salary: "))
+print("Name: ",name)
+print("Age: ",age)
+print("Salary: ",Salary)

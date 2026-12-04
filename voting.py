@@ -1,0 +1,5 @@
+age = 2
+if age >= 18:
+    print("Eligible to vote")
+else:
+    print("Not eligible")
